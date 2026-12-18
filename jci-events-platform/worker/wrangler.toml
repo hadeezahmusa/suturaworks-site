@@ -1,0 +1,34 @@
+# Cloudflare Worker settings. Replace every value marked CHANGE ME before the
+# first deploy. docs/SETUP.md walks through each one.
+name = "events-api"                     # CHANGE ME: the Worker's name
+main = "src/index.js"
+compatibility_date = "2025-09-01"
+workers_dev = true
+
+# Every minute: scheduled lobby posts, waiting lobby emails and notifications.
+[triggers]
+crons = ["* * * * *"]
+
+[observability]
+enabled = true
+
+[vars]
+SITE_URL = "https://example.org/event/"                 # CHANGE ME: same as URLS.site in site/event.config.js
+ALLOWED_ORIGINS = "https://example.org"                 # CHANGE ME: where the public pages are served from, comma separated
+MAIL_FROM = "Event Registration <events@example.org>"   # CHANGE ME: a sender on a domain verified in Resend
+REPLY_TO = "events@example.org"                         # CHANGE ME
+ADMIN_EMAILS = "admin@example.org"                      # CHANGE ME: comma separated; these people can sign in to /admin
+
+[[d1_databases]]
+binding = "DB"
+database_name = "events"                                # CHANGE ME if you like
+database_id = "00000000-0000-0000-0000-000000000000"    # CHANGE ME: from `wrangler d1 create events`
+
+[[kv_namespaces]]
+binding = "KV"
+id = "00000000000000000000000000000000"                 # CHANGE ME: from `wrangler kv namespace create KV`
+
+# Secrets (set with `wrangler secret put`, never stored in this file):
+#   RESEND_API_KEY  sends the emails through Resend
+#   SESSION_SECRET  long random value that signs the admin sign-in cookie
+#   VERIFIER_EMAILS comma separated; can verify payments only (kept out of the code)

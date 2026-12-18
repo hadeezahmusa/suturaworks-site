@@ -1,0 +1,57 @@
+/* Theme for the public pages: registration, the team app, the stage screen,
+   briefs, scoring and feedback.
+
+   The main colours and fonts are set once in event.config.js (THEME), and
+   brand.js copies them into the variables below when a page loads. The
+   values here are the fallbacks, plus extra shades the pages use. Edit this
+   file when you want finer control than THEME gives you.
+
+   Every stylesheet in this folder uses only these variables, so changing a
+   value here changes it everywhere. See docs/STYLING.md. */
+
+:root {
+  /* Brand */
+  --primary: #1F3A5F;            /* headers, buttons, dark panels */
+  --primary-2: #2F5B8C;          /* links, secondary buttons, labels */
+  --accent: #E0A526;             /* highlights, call to action */
+  --support: #2F7D6D;            /* success, confirmed, members */
+  --support-bright: #5CC9B5;     /* support colour on dark backgrounds */
+
+  /* Shades worked out from the brand colours. Leave these unless you need to. */
+  --primary-deep: color-mix(in srgb, var(--primary) 78%, #000);
+  --primary-deeper: color-mix(in srgb, var(--primary) 60%, #000);
+  --primary-lift: color-mix(in srgb, var(--primary) 85%, #fff);
+  --primary-soft: color-mix(in srgb, var(--primary) 35%, #fff);   /* light text on dark */
+  --on-primary-soft: color-mix(in srgb, var(--primary) 15%, #fff);
+  --tint: color-mix(in srgb, var(--primary) 10%, #fff);           /* pale backgrounds */
+
+  /* Text and surfaces */
+  --ink: #16202C;                /* main text */
+  --body: #4B5868;               /* paragraphs */
+  --mute: #5B6878;               /* small print */
+  --line: #E3E8EE;               /* borders */
+  --rule: #CDD5DF;               /* dividers */
+  --panel: #F5F7FA;              /* soft boxes */
+  --bg: #F3F5F8;                 /* page background */
+  --card: #FFFFFF;
+
+  /* Fonts. Load any web font you name here in the page <head>. */
+  --font-heading: Poppins, "Segoe UI", system-ui, sans-serif;
+  --font-body: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+
+  /* Older names used inside the stylesheets. They point at the ones above. */
+  --navy: var(--primary); --blue: var(--primary-2); --yel: var(--accent); --teal: var(--support);
+  --deep: var(--primary-deep); --deeper: var(--primary-deeper); --sky: var(--primary-soft); --paper: var(--panel);
+  --display: var(--font-heading); --text: var(--font-body); --mono: var(--font-mono);
+  --amber: #F29A2E; --red: #E5533D;
+}
+
+/* Pages stay hidden until brand.js has filled in the event's words, so
+   nobody sees {{placeholders}}. If scripts fail, the page shows anyway
+   after three seconds. */
+html:not(.ev-ready) body { visibility: hidden; animation: ev-reveal 0s linear 3s forwards; }
+@keyframes ev-reveal { to { visibility: visible; } }
+
+/* Parts of a page that belong to a module switched off in event.config.js. */
+[data-module-off] { display: none !important; }
