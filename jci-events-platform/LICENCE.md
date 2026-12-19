@@ -6,13 +6,13 @@
 
 **Licensor:** Sutura Works Limited, a company incorporated in Nigeria ("Sutura Works").
 
-**Licensee:** [Full legal name of the JCI entity], [address] ("the Licensee").
+**Licensee:** JCI Aso [confirm full legal name, e.g. Junior Chamber International Aso], Suite B21, Abuja Shopping Mall, Zone 3, Wuse, Abuja [confirm address] ("the Licensee").
 
 **Software:** the events platform in this repository, including its source
 code, database schema, templates, documentation and any updates Sutura Works
 supplies ("the Software").
 
-**Effective date:** [date]
+**Effective date:** [date of signing]
 
 ## 1. Ownership
 
@@ -24,10 +24,8 @@ to the Licensee.
 registrations, attendee records and other information it enters into the Software.
 
 1.3 Changes the Licensee makes to the Software ("Modifications") are covered by
-this licence in the same way as the Software. [Option A: The Licensee grants
-Sutura Works a free, permanent licence to use any Modification in the Software.]
-[Option B: The Licensee owns its Modifications, but may use them only with the
-Software and under this licence.]
+this licence in the same way as the Software. The Licensee owns its
+Modifications, but may use them only with the Software and under this licence.
 
 ## 2. What the Licensee may do
 
@@ -35,8 +33,8 @@ Sutura Works grants the Licensee a non-exclusive, non-transferable licence to:
 
 (a) install, host and run the Software on infrastructure the Licensee chooses;
 
-(b) use it to run events organised by [the Licensee only] [the Licensee and its
-affiliated local organisations in Nigeria, listed in Schedule 1];
+(b) use it to run events organised by the Licensee only. Other JCI local
+organisations, JCI Nigeria and JCI International are not covered;
 
 (c) change its configuration, wording, styling and code to suit those events; and
 
@@ -58,14 +56,13 @@ paid or free;
 
 ## 4. Fees
 
-[No fee is payable.] [The Licensee will pay Sutura Works NGN [amount] [once]
-[per year] [per event], due within [30] days of invoice.]
+No fee is payable.
 
 ## 5. Term and ending
 
-5.1 This licence starts on the effective date and continues [until ended under
-this clause] [for [number] years, then renews yearly unless either party gives
-[60] days' written notice].
+5.1 This licence starts on the effective date and runs for three years. It then
+renews for one year at a time unless either party gives the other at least 90
+days' written notice before the end of the current period.
 
 5.2 Sutura Works may end this licence by written notice if the Licensee breaks
 it and does not put the breach right within 30 days of being told about it.
@@ -78,7 +75,6 @@ export it first.
 
 The Software is supplied as it stands. Sutura Works has no duty to provide
 support, updates or fixes unless the parties agree that separately in writing.
-[Optional: Sutura Works will provide [scope of support] for [period].]
 
 ## 7. Data protection
 
@@ -114,15 +110,14 @@ errors. The Licensee is responsible for testing it before each event.
 
 To the extent the law allows, Sutura Works is not liable for any indirect or
 consequential loss, or for loss of data, revenue or goodwill, arising from the
-Software. Its total liability under this licence is limited to [the fees paid in
-the 12 months before the claim] [NGN [amount]].
+Software. Its total liability under this licence, for all claims together, is
+limited to NGN 100,000.
 
 ## 11. General
 
 11.1 This licence is governed by the laws of the Federal Republic of Nigeria.
-The parties will try to settle any dispute by discussion first. [Disputes not
-settled within 30 days go to [the courts of the Federal Capital Territory]
-[arbitration in Abuja under the Arbitration and Mediation Act 2023].]
+The parties will try to settle any dispute by discussion first. Disputes not
+settled within 30 days go to the High Court of the Federal Capital Territory, Abuja.
 
 11.2 The Licensee may not transfer this licence without Sutura Works' written
 consent.
@@ -134,10 +129,10 @@ in writing and signed by both parties.
 
 For Sutura Works Limited: ______________________  Name: __________________  Date: __________
 
-For the Licensee: ______________________  Name: __________________  Date: __________
+For JCI Aso, by its leadership: ______________________  Name: __________________  Role: __________  Date: __________
 
 ---
 
 ## Schedule 1: Organisations covered
 
-[List the organisations allowed to use the Software under clause 2(b), or write "None".]
+None. The licence covers JCI Aso only.
